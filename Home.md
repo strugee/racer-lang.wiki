@@ -37,4 +37,10 @@ Rough notes from the party discussion (which lasted about 1.5 _hours_):
 * Failure of the developer to check in regularly will cause the binary to be marked insecure, causing the "insecurely compiled" warnings at startup
 * Binaries contain ads
 * Developer can pay to give users the option to pay to have ads removed (developer takes a cut in this case)
+* All logging goes to syslog (crashes if it can't connect)
 * ...
+
+# Session ideas
+
+* All variables have to be emoticons
+* Editor uses Comic Sans (or maybe a terrible X11 pixel font that looks terrible on all screens?)
