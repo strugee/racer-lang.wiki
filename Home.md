@@ -159,3 +159,4 @@ Rough notes from the party discussion (which lasted about 1.5 _hours_):
 
 * Something about XML namespaces
 * Implicit variable passing from Perl
+* INTERCAL please directives
