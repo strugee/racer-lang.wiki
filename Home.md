@@ -154,3 +154,8 @@ Rough notes from the party discussion (which lasted about 1.5 _hours_):
 # Memory management ideas
 * Garbage collector in stdlib but it sucks?
 * Automatic garbage collector but it has an "are you sure?" callback?
+
+# PyCon 2025 sprints
+
+* Something about XML namespaces
+* Implicit variable passing from Perl
